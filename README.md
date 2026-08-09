@@ -1,3 +1,6 @@
+ $env:Path += ";C:\msys64\ucrt64\bin"
+
+
 # DPI Engine - Deep Packet Inspection System
 
 

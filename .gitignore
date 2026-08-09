@@ -1,0 +1,6 @@
+*.exe
+*.pcap
+*.pcapng
+.vscode/
+build/
+bin/
